@@ -89,7 +89,8 @@ class TipsDataAnalysis:
         plt.show()
         
         print("Heatmap generated successfully!")
-    
+    # TODO: Add outlier detection in next analysis step
+
     def create_histogram_stackplot_scatter(self):
         """Create histogram, stackplot, and scatter plot"""
         print("\n" + "="*60)
